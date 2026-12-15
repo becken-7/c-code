@@ -1,11 +1,9 @@
-
 #include <iostream>
 using namespace std;
 class Point {
 public:
     Point(int xx = 0, int yy = 0) : x(xx), y(yy) {}
 
-    
     Point& operator++() {
         ++x; ++y;
         return *this;
@@ -15,10 +13,9 @@ public:
         return *this;
     }
 
-    
     Point operator++(int) {
         Point old(*this);
-        ++(*this);            
+        ++(*this);
         return old;
     }
     Point operator--(int) {
@@ -56,7 +53,7 @@ int main() {
     cout << "p-- 的结果 = " << p-- << endl;
     cout << "此时 p = " << p << endl;
     Point& r = ++p;
-    r = Point(10, 20);       
+    r = Point(10, 20);
     cout << "\n前缀返回的是原对象的引用：修改引用后 p = " << p << endl;
 
     return 0;

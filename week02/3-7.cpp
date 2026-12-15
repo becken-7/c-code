@@ -7,7 +7,7 @@ short int dle(unsigned short int x,unsigned short int y){
      else{
         return x/y;
      }
-} 
+}
 int main(){
     int a,b;
     cin>>a>>b;

@@ -8,7 +8,7 @@ int main() {
 
     long long term = 0, sum = 0;
     for (int i = 0; i < n; i++) {
-        term = term * 10 + a;  
+        term = term * 10 + a;
         sum += term;
     }
 

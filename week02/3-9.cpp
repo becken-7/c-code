@@ -2,11 +2,11 @@
 using namespace std;
 bool jud(int x){
     if(x<2){
-        return false;       
+        return false;
     }
     for(int i=2;i*i<=x;i++){
         if(x%i==0){
-            return false;   
+            return false;
         }
     }
     return true;

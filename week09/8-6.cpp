@@ -1,17 +1,15 @@
-
 #include <iostream>
 #include <iomanip>
 using namespace std;
 
 const double PI = 3.14159265358979323846;
 
-
 class Shape {
 public:
-    virtual ~Shape() {}                     
-    virtual double getArea() const = 0;     
-    virtual double getPerim() const = 0;    
-    virtual void show() const {             
+    virtual ~Shape() {}
+    virtual double getArea() const = 0;
+    virtual double getPerim() const = 0;
+    virtual void show() const {
         cout << "面积 = " << getArea() << "，周长 = " << getPerim() << endl;
     }
 };

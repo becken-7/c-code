@@ -6,7 +6,7 @@ int main() {
     cout << "请输入一个整数：";
     cin >> n;
 
-    int t = n; 
+    int t = n;
     long long rev = 0;
     while (t != 0) {
         rev = rev * 10 + t % 10;

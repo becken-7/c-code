@@ -3,23 +3,21 @@ using namespace std;
 class Student
 {
     private:
-        static int count;       //统计学生的总数
-        int StudentNo;         //普通数据成员，学号
+        static int count;
+        int StudentNo;
     public:
         Student( )
         {  ++count;
             StudentNo=count;  }
-//  静态数据成员和一般数据成员的区别
 
-
-     void Print(  ) 
+     void Print(  )
      {
           cout<<"Student"<<StudentNo<<" ";
           cout<<"count="<<count<<endl;
       }
 };
-int Student::count=0;   
-      //静态数据成员必须在类外初始化，前面不能加static
+int Student::count=0;
+
 int main( )
 {
     Student Student1;
