@@ -14,7 +14,7 @@
 
 周实验每道题单独编译。以第 3-10 题为例，在仓库根目录运行 `g++ -std=c++17 week02/3-10.cpp -o gcd.exe`。第 5-13 题需保留同目录的 `5-13_classes.h`。
 
-综合实验在 [course-scheduling](course-scheduling/) 下。Windows 安装 MinGW-w64 后，在该目录先运行 `build.bat`，再运行 `run.bat`。根目录 ZIP 已包含可执行文件和相同源码。详见[数据说明](course-scheduling/README.txt)及[测试记录](course-scheduling/results.txt)。
+综合实验在 [course-scheduling](course-scheduling/) 下。Windows 安装 MinGW-w64 后，在该目录先运行 `build.bat`，再运行 `run.bat`。Word 实验报告与源码均在该目录内。详见[数据说明](course-scheduling/README.txt)及[测试记录](course-scheduling/results.txt)。
 
 ## 修订后的复测
 
