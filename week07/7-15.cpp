@@ -22,7 +22,7 @@ int main()
     cout << "ok1 == ok2 ? " << (ok1 == ok2 ? "yes" : "no") << endl;
 
     cout << "pd->y       = " << pd->y << endl;
-    cout << "bad->y      = " << bad->y << "  <-- 把 Base1::x 的 4 字节当成 float 读" << endl;
+    cout << "bad == ok1 ? " << (bad == ok1 ? "yes" : "no") << endl;
     cout << "ok1->y      = " << ok1->y << endl;
 
     delete pd;
